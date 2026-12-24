@@ -10,7 +10,6 @@
   const S = PF.tour;
   const BASE = PF.base;
   const NAV = [['inicio', 'Inicio'], ['agenda', 'Agenda'], ['espera', 'Lista de espera'], ['bandeja', 'Bandeja'], ['pacientes', 'Clientes']];
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = id => document.getElementById(id);
   const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const pad = n => String(n).padStart(2, '0');
@@ -34,7 +33,7 @@
   });
 
   let cur = -1, run = 0, tourTimer = null;
-  const sleep = ms => new Promise(r => setTimeout(r, reduce ? 0 : ms));
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
 
   function renderPanel(i) {
     const c = S[i];
@@ -64,7 +63,7 @@
     const wait = ms => instant ? Promise.resolve() : sleep(ms);
     for (const [who, text, time] of S[i].msgs) {
       if (token !== run) return;
-      if (who === 'a' && !reduce && !instant) {
+      if (who === 'a' && !instant) {
         const t = document.createElement('div'); t.className = 'tour-typing'; t.innerHTML = '<i></i><i></i><i></i>'; box.appendChild(t);
         await wait(650); t.remove(); if (token !== run) return;
       }
