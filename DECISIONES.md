@@ -40,7 +40,8 @@ Implementación del agente: pago único en 3 cuotas. Con contrato anual no tiene
 - Mensual sin permanencia: sin beneficio.
 - Los beneficios no se suman entre sí.
 - Garantía de 30 días: si el agente no queda operando a conformidad, se devuelve el pago de la implementación.
-- Reajuste por IPC una vez al año. Las plantillas de WhatsApp las cobra Meta directamente en la cuenta del cliente.
+- Reajuste por IPC una vez al año.
+- Costos de WhatsApp (29 de diciembre de 2026): el valor de Meta lo paga ARGUS y está incluido en la mensualidad. Si Meta lo carga en la cuenta del cliente, se descuenta de su factura. Solo las campañas tienen costo extra, con el valor de Meta incluido en la cotización.
 
 Los contratos anteriores de octubre de 2026 (50% de descuento por cierre hasta el 31 de octubre) no se alteran. El bloque promocional de la web se oculta después del 31 de octubre según la fecha de America/Santiago. Revisar y archivar la oferta al vencer; no renovar la fecha automáticamente.
 
@@ -61,7 +62,7 @@ Horario ordinario propuesto: lunes a viernes, 08:00–18:00, hora de Chile. Prim
 
 No hay resultados de clientes verificados para publicar en esta versión. Las demostraciones y sus indicadores son ficticios. Se retiraron estimaciones porcentuales de la portada.
 
-Las páginas legales usan los textos públicos del documento 14 de la edición facilitada por el usuario, conservando su estado de desarrollo. No se declara ATLAS habilitado para pacientes reales por haber publicado el sitio. El ZIP privado no se incorpora a este repositorio público.
+Las páginas legales usan los textos públicos del documento 14 de la edición facilitada por el usuario, actualizados el 29 de diciembre de 2026: ATLAS y SENTINEL se describen como servicios activos. ATLAS Salud mantiene la puesta en servicio por clínica. El ZIP privado no se incorpora a este repositorio público.
 
 Las propuestas de actualización del contrato y orden de servicio que resuelven WhatsApp incluido se entregaron por separado. Deben revisarse en el repositorio privado de ATLAS antes de usarse para contratar; la publicación comercial no modifica instrumentos firmados.
 
